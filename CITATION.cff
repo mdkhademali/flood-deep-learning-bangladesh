@@ -3,8 +3,8 @@ message: "If you use this software or methodology, please cite it as below."
 title: "Deep Learning-Based Multi-Temporal Flood Extent Mapping Using Sentinel-1 SAR: A GeoAI Framework for Flood Dynamics Assessment in Bangladesh"
 authors:
   - family-names: Ali
-    given-names: "Md Khadem"
-    affiliation: "Centre for Environmental Research & Innovation (CERI); Department of Geography and Environment, National University, Bangladesh"
+    given-names: "Md. Khadem"
+    affiliation: "Department of Geography and Environment, National University, Gazipur-1704 Bangladesh"
 date-released: 2026-08-30
 version: "1.0.0"
 repository-code: "https://github.com/mdkhademali/flood-deep-learning-bangladesh"
@@ -19,5 +19,3 @@ keywords:
   - Bangladesh
   - semantic segmentation
   - U-Net
-# NOTE: no DOI has been minted for this repository yet. If archived via
-# Zenodo or a similar service, add the resulting DOI field here.
